@@ -87,6 +87,6 @@ The viewer link gives access to your session; share it only with its owner. Keep
 | Live | $0.41 | A person can watch and take over |
 | Anywhere | $1.29 | Browser in a country you choose |
 
-New accounts receive $0.25 of starter credit once per email address at first sign-in, valid for 30 days. Browser time is prepaid and charged per started minute at the tier's hourly price. The total is rounded up once to the nearest $0.000001. A browser can start only when the balance covers its requested time plus startup. End it when finished.
+New accounts receive $0.25 of starter credit at first sign-in; unused credit stays on the account. Browser time is prepaid and charged per started minute at the tier's hourly price. The total is rounded up once to the nearest $0.000001. A browser can start only when the balance covers its requested time plus startup. End it when finished.
 
 See the [Bumblebeez Grok plugin](https://github.com/DO-SAY-GO/bumblebeez-grok-plugin) for the documented MCP workflow. The hosted service has its own terms; examples are provided under the [MIT license](LICENSE).
