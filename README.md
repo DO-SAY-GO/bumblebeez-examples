@@ -1,6 +1,6 @@
 # Bumblebeez examples
 
-Bumblebeez gives your AI a hosted, disposable browser it can drive. New accounts get 25 cents of starter credit, with no card needed. [Start with Bumblebeez](https://bumblebeez.ai/go/gh-bbz-examples-readme?to=billing).
+Bumblebeez gives Claude, ChatGPT, Cursor and VS Code a hosted browser over MCP. Browser time starts at $0.07 per hour; the first $0.25 is free, with no card needed. [Start with Bumblebeez](https://bumblebeez.ai/go/gh-bumblebeez-examples-readme?to=billing).
 
 Connect your AI, then try the page-reading script or a human login handoff below. Use sites and accounts you are authorized to access. Browser time uses your prepaid balance.
 
